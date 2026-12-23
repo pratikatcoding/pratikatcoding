@@ -155,8 +155,11 @@ A security research project focused on network assessment and reporting.
 <a href="https://github.com/pratikatcoding">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=pratikatcoding&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&number_format=long" alt="Pratik's GitHub statistics, including total commits" />
 </a>
-<a href="https://github.com/pratikatcoding">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pratikatcoding&layout=compact&theme=github_dark&hide_border=true" alt="Most used programming languages" />
+<img
+  height="180"
+  src="https://github-readme-stats.vercel.app/api?username=pratikatcoding&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&v=20261223"
+  alt="GitHub Total Commits"
+/>
 </a>
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=pratikatcoding&theme=github-dark-blue&hide_border=true)](https://github.com/pratikatcoding)
