@@ -153,7 +153,7 @@ A security research project focused on network assessment and reporting.
 <div align="center">
 
 <a href="https://github.com/pratikatcoding">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=pratikatcoding&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="Pratik's GitHub statistics" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=pratikatcoding&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&number_format=long" alt="Pratik's GitHub statistics, including total commits" />
 </a>
 <a href="https://github.com/pratikatcoding">
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pratikatcoding&layout=compact&theme=github_dark&hide_border=true" alt="Most used programming languages" />
@@ -161,7 +161,7 @@ A security research project focused on network assessment and reporting.
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=pratikatcoding&theme=github-dark-blue&hide_border=true)](https://github.com/pratikatcoding)
 
-[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=pratikatcoding&theme=github-compact&hide_border=true)](https://github.com/pratikatcoding)
+[![Contribution Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=pratikatcoding&theme=github-compact&hide_border=true)](https://github.com/pratikatcoding)
 
 </div>
 
