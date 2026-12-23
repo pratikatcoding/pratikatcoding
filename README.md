@@ -152,14 +152,26 @@ A security research project focused on network assessment and reporting.
 
 <div align="center">
 
+<!--
+  The shared GitHub Readme Stats service can fail when include_all_commits=true
+  triggers GitHub's commit-search API. Omitting that parameter uses the
+  standard contribution-based stats instead (not an all-time commit total).
+-->
+
 <a href="https://github.com/pratikatcoding">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=pratikatcoding&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&number_format=long" alt="Pratik's GitHub statistics, including total commits" />
+  <img
+    height="180"
+    src="https://github-readme-stats.vercel.app/api?username=pratikatcoding&show_icons=true&theme=github_dark&hide_border=true&hide_rank=true"
+    alt="Pratik's GitHub statistics"
+  />
 </a>
-<img
-  height="180"
-  src="https://github-readme-stats.vercel.app/api?username=pratikatcoding&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&v=20261223"
-  alt="GitHub Total Commits"
-/>
+
+<a href="https://github.com/pratikatcoding">
+  <img
+    height="180"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=pratikatcoding&layout=compact&theme=github_dark&hide_border=true"
+    alt="Most used programming languages"
+  />
 </a>
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=pratikatcoding&theme=github-dark-blue&hide_border=true)](https://github.com/pratikatcoding)
